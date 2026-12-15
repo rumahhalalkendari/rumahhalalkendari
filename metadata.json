@@ -1,0 +1,8 @@
+{
+  "name": "Rumah Halal Kendari",
+  "description": "Layanan konsultasi dan pendampingan sertifikasi halal profesional di Indonesia. Pendampingan resmi jalur Reguler, Self-Declare, dan penyusunan SJPH dari Kendari untuk seluruh Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
